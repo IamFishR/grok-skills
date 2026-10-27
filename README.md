@@ -5,9 +5,29 @@ macOS/Linux: `gh api repos/IamFishR/grok-skills/contents/install.sh -H "Accept: 
 Windows (PowerShell): `gh api repos/IamFishR/grok-skills/contents/install.ps1 -H "Accept: application/vnd.github.raw" | Out-String | iex`
 Re-run to update.
 
-Sources (pinned snapshots, original licences kept in each folder):
+## Skills
+| Skill | When |
+|---|---|
+| **anti-slop-design** | Multi-surface features with agents; kill AI chrome; Grok Build prompt patterns |
+| **verify-before-done** | Verify (tests/build/screenshot) before claiming done; fresh-context review; risk-based approval |
+| frontend-design | Distinctive visual direction (Anthropic) |
+| design-taste-frontend | Landing/marketing anti-slop art direction |
+| ui-ux-pro-max | App screens / dashboards styles & UX |
+| web-design-guidelines | Audit finished UI (Vercel) |
+| accessibility-compliance | WCAG 2.2 AA |
+
+Anti-slop + verify index: [`docs/ANTI-SLOP.md`](docs/ANTI-SLOP.md)
+
+## Rules
+- `rules/DESIGN_RULES.md` — UX-first house rules
+- `rules/VERIFY_RULES.md` — verify-before-done + fresh review
+Installers copy every `rules/*.md` into `~/.grok/rules/`.
+
+## Sources (pinned snapshots; original licences kept in each folder)
 - frontend-design — anthropics/skills@dbd4588
 - design-taste-frontend — Leonxlnx/taste-skill@f624f37 (skills/taste-skill)
 - web-design-guidelines — vercel-labs/agent-skills@063bee9
 - ui-ux-pro-max — nextlevelbuilder/ui-ux-pro-max-skill@56ea9cf
 - accessibility-compliance — wshobson/agents@00cf9a1 (plugins/ui-design)
+- anti-slop-design — in-house (2026-10-28), process from @reactiverobot Design-with-AI pt1/pt2 + Rakesh Grok Build workflow
+- verify-before-done — in-house (2026-10-28), practice adapted from Addy Osmani / Claude Code team review write-up for Grok Build

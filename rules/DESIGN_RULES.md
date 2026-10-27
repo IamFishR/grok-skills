@@ -18,6 +18,7 @@ Define them once as CSS variables / theme tokens (e.g. `--color-primary`). Check
 - **ui-ux-pro-max**: styles, palettes, font pairings and UX rules per stack; use for app screens and dashboards.
 - **web-design-guidelines** (Vercel): audit finished UI against the Web Interface Guidelines before calling a task done.
 - **accessibility-compliance** (wshobson): WCAG 2.2 AA, semantic HTML, ARIA, full keyboard navigation, focus states.
+- **anti-slop-design** (in-house): multi-surface agent features — understand → rough-in → state sweep → crux polish → dogfood. Remove chrome first. See `docs/ANTI-SLOP.md`.
 
 ## Non-negotiables
 1. UX first: the main task must be obvious and reachable in the fewest steps; clear empty, loading, error and success states.
@@ -26,3 +27,13 @@ Define them once as CSS variables / theme tokens (e.g. `--color-primary`). Check
 4. Responsive: works at 360px mobile up to wide desktop.
 5. Microcopy is short, plain and helpful.
 6. Before finishing any UI task, self-review against web-design-guidelines + accessibility-compliance and fix issues.
+
+
+## Anti-slop (complex features)
+Follow `anti-slop-design` when a change touches more than one screen:
+1. Map surfaces + states before any multi-screen prompt.
+2. Rough-in, then skim the agent path for surprises.
+3. Eyes on every state; **remove** before add.
+4. Zoom into 1–3 crux surfaces (HTML / focused pass).
+5. Dogfood with before/after notes; ship and learn.
+Project `DESIGN.md` tokens win over the brand table above when they conflict (e.g. InFlow jet + sunset).
