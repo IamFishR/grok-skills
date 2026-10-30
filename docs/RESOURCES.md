@@ -11,3 +11,9 @@ Each entry: link, what it is, how we use it.
 - Link: https://x.com/emilwidlund/status/2115213417539879300
 - What: motion videos with no After Effects. Every frame is TypeScript in a browser on a timeline (thread explains how).
 - Use: Grok Build makes promo videos in code (InFlow Play promo, QA Studio Pro CWS clip, portfolio reels) using real brand tokens and screens, so they're editable and re-runnable.
+
+## 2026-10-30 · Android Skills v1.0.19 (official android/skills repo)
+- Link: https://github.com/android/skills/releases/tag/v1.0.19
+- Source post: https://x.com/nicolaou_nicos/status/2115839998024900874
+- What: Google's official agent skills for Android, 36 in this release. Areas: Jetpack Compose (incl. Ink), Security (permissions), Testing (setup), Google Play (Engage SDK), Device AI (AppFunctions, LiteRT runtime), Identity (verified email), Wear OS (Wear Compose M3). v1.0.19 updated 9 of them.
+- Use: reference for Grok Build prompts. HisabKitabh: android-permissions-security and testing-setup (SMS permissions, tests). MindfulWork: Play skills for store and policy work. InFlow v2: Compose patterns and on-device AI (AppFunctions, LiteRT). Not vendored or installed into grok-skills; that needs Rakesh's separate yes.
