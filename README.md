@@ -15,6 +15,7 @@ Re-run to update.
 | ui-ux-pro-max | App screens / dashboards styles & UX |
 | web-design-guidelines | Audit finished UI (Vercel) |
 | accessibility-compliance | WCAG 2.2 AA |
+| Android (6): android-permissions-security, testing-setup, play-policy-insights, appfunctions, litert-lm, jetpack-compose-performance | HisabKitabh security/tests, Play policy, InFlow Compose + on-device AI (official android/skills) |
 
 Anti-slop + verify index: [`docs/ANTI-SLOP.md`](docs/ANTI-SLOP.md)
 
@@ -31,3 +32,4 @@ Installers copy every `rules/*.md` into `~/.grok/rules/`.
 - accessibility-compliance — wshobson/agents@00cf9a1 (plugins/ui-design)
 - anti-slop-design — in-house (2026-10-28), process from @reactiverobot Design-with-AI pt1/pt2 + Rakesh Grok Build workflow
 - verify-before-done — in-house (2026-10-28), practice adapted from Addy Osmani / Claude Code team review write-up for Grok Build
+- Android skills (6) — android/skills@6daa53e (v1.0.19, Apache-2.0)
