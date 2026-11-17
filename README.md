@@ -10,6 +10,7 @@ Re-run to update.
 |---|---|
 | **anti-slop-design** | Multi-surface features with agents; kill AI chrome; Grok Build prompt patterns |
 | **verify-before-done** | Verify (tests/build/screenshot) before claiming done; fresh-context review; risk-based approval |
+| **code-review** | Reviewer-side diff review: stated intent, Important/Nit/Pre-existing, confirm before posting |
 | frontend-design | Distinctive visual direction (Anthropic) |
 | design-taste-frontend | Landing/marketing anti-slop art direction |
 | ui-ux-pro-max | App screens / dashboards styles & UX |
@@ -32,4 +33,5 @@ Installers copy every `rules/*.md` into `~/.grok/rules/`.
 - accessibility-compliance — wshobson/agents@00cf9a1 (plugins/ui-design)
 - anti-slop-design — in-house (2026-10-28), process from @reactiverobot Design-with-AI pt1/pt2 + Rakesh Grok Build workflow
 - verify-before-done — in-house (2026-10-28), practice adapted from Addy Osmani / Claude Code team review write-up for Grok Build
+- code-review — in-house (2026-11-17), reviewer-side process adapted from Addy Osmani et al. / Claude Code team code review post
 - Android skills (6) — android/skills@6daa53e (v1.0.19, Apache-2.0)

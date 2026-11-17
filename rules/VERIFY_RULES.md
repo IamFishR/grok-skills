@@ -12,3 +12,4 @@ Adapted for Grok Build from continuous verify + fresh-context review practice
 7. **Encode repeats.** Recurring review nits → AGENTS.md, REVIEW.md, skill, or lint — not another reminder.
 
 See `skills/verify-before-done/SKILL.md` and `docs/ANTI-SLOP.md`.
+Reviewers follow `skills/code-review/SKILL.md` (diff-only; do not edit).

@@ -11,6 +11,7 @@ Living index so Rakesh (and bots) stop losing track. Skill: `skills/anti-slop-de
 | Ref marketplace ref-skills / ui-sweep idea | https://github.com/ref-tools/marketplace/tree/main/plugins/ref-skills | State screenshot sweeps |
 | design-taste-frontend (in this repo) | `skills/design-taste-frontend/` | Marketing/landing anti-slop art direction |
 | verify-before-done (in this repo) | `skills/verify-before-done/` | Tests/build/screenshot before done; fresh-context review |
+| code-review (in this repo) | `skills/code-review/` | Reviewer-side diff review; Important / Nit / Pre-existing |
 | Addy Osmani — Claude Code team review | https://x.com/addyosmani/status/2114604912520921136 · https://claude.dev/blog/solving-code-review-at-anthropic/ | Continuous verify + risk-based human approval (adapt for Grok Build) |
 | frontend-design (in this repo) | `skills/frontend-design/` | Distinctive visual direction |
 | InFlow DESIGN.md brand | jet `#0A0A0A` + sunset `#FF6308` | Product tokens (not the blue defaults in DESIGN_RULES for other apps) |
