@@ -17,3 +17,8 @@ Each entry: link, what it is, how we use it.
 - Source post: https://x.com/nicolaou_nicos/status/2115839998024900874
 - What: Google's official agent skills for Android, 36 in this release. Areas: Jetpack Compose (incl. Ink), Security (permissions), Testing (setup), Google Play (Engage SDK), Device AI (AppFunctions, LiteRT runtime), Identity (verified email), Wear OS (Wear Compose M3). v1.0.19 updated 9 of them.
 - Use: reference for Grok Build prompts. HisabKitabh: android-permissions-security and testing-setup (SMS permissions, tests). MindfulWork: Play skills for store and policy work. InFlow v2: Compose patterns and on-device AI (AppFunctions, LiteRT). Not vendored or installed into grok-skills; that needs Rakesh's separate yes.
+
+## 2026-11-24 · Uber: optimizing Uber's agent skills
+- Link: https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/
+- What: Uber: evals + cost levers for 5k agent skills (always-on/core/domain tiers, worker-on-cheaper-model, script-at-load, papercut bug reports)
+- Use: playbook for keeping grok-skills lean as it grows. Tier skills (always-on rules vs core design skills vs per-product), run token-heavy worker steps on a cheaper model (fits the qwen-design rule, and only when Rakesh picks it), move fixed setup into scripts that run at load, and log small skill bugs as papercuts. Not vendored.
