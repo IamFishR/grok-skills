@@ -22,3 +22,8 @@ Each entry: link, what it is, how we use it.
 - Link: https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/
 - What: Uber: evals + cost levers for 5k agent skills (always-on/core/domain tiers, worker-on-cheaper-model, script-at-load, papercut bug reports)
 - Use: playbook for keeping grok-skills lean as it grows. Tier skills (always-on rules vs core design skills vs per-product), run token-heavy worker steps on a cheaper model (fits the qwen-design rule, and only when Rakesh picks it), move fixed setup into scripts that run at load, and log small skill bugs as papercuts. Not vendored.
+
+## 2026-11-25 · shadcn UI SDK (@uisdk) + AI SDK WebMCP · DEFAULT for web front-end
+- Link: https://x.com/shadcn/status/2125396779591925850
+- What: shadcn's UI SDK with the AI SDK's new WebMCP support. Components expose their own tools, so a model can drive the UI directly ("add two mugs") without screenshots or clicking.
+- Use: Rakesh's default pick for any future web front-end (his words: "If we ever want front-end, we will use this."). Name it in Grok Build prompts for web UI: infloweb, the QA Studio Pro site, the portfolio. It helps UX, DX and agent experience at once. Pairs with Arc UI (shadcn-based) and Impeccable. Not vendored.
