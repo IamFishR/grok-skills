@@ -26,4 +26,4 @@ Each entry: link, what it is, how we use it.
 ## 2026-11-25 · shadcn UI SDK (@uisdk) + AI SDK WebMCP · DEFAULT for web front-end
 - Link: https://x.com/shadcn/status/2125396779591925850
 - What: shadcn's UI SDK with the AI SDK's new WebMCP support. Components expose their own tools, so a model can drive the UI directly ("add two mugs") without screenshots or clicking.
-- Use: Rakesh's default pick for any future web front-end (his words: "If we ever want front-end, we will use this."). Name it in Grok Build prompts for web UI: infloweb, the QA Studio Pro site, the portfolio. It helps UX, DX and agent experience at once. Pairs with Arc UI (shadcn-based) and Impeccable. Not vendored.
+- Use: Rakesh's default pick for any future web front-end (his words: "If we ever want front-end, we will use this."). Name it in Grok Build prompts for web UI: infloweb, the QA Studio Pro site, the portfolio. It helps UX, DX and agent experience at once. Pairs with Arc UI (shadcn-based). Not vendored.
