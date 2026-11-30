@@ -27,3 +27,8 @@ Each entry: link, what it is, how we use it.
 - Link: https://x.com/shadcn/status/2125396779591925850
 - What: shadcn's UI SDK with the AI SDK's new WebMCP support. Components expose their own tools, so a model can drive the UI directly ("add two mugs") without screenshots or clicking.
 - Use: Rakesh's default pick for any future web front-end (his words: "If we ever want front-end, we will use this."). Name it in Grok Build prompts for web UI: infloweb, the QA Studio Pro site, the portfolio. It helps UX, DX and agent experience at once. Pairs with Arc UI (shadcn-based). Not vendored.
+
+## 2026-11-30 · Volkan: clean product palettes (Paper–Crimson)
+- Link: https://x.com/volkanakielle/status/2127090722142892328
+- What: Ten printed 50–900 colour scales that work as one product system: Paper (Canvas), Stone (Surface), Slate (Muted), Graphite (Ink), Indigo (Primary), Sky (Info), Coral (Accent), Amber (Warning), Sage (Success), Crimson (Danger). Rakesh (30 Nov 2026): always use these colours.
+- Use: Fleet-wide colour source in `rules/DESIGN_RULES.md`. Always pick from these palettes. A product's DESIGN.md chooses the full system or a single scale. Check the contrast notes in that file before using a mid-step as body text (Coral, Sky, Amber and Sage featured fills fail or are large-text-only on Paper 50).
